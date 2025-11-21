@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Watch — AAPwebsite</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+  <a href="index.html"><img src="images/logo.png" alt="logo" class="logo"></a>
+  <div class="brand-title">This is hard. You're not alone.</div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Nick</a>
+      <a href="history.html">History</a>
+      <a href="watch.html" class="active">Watch</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Watch</h1>
+    <section class="card">
+      <div class="watch-grid">
+        <article class="watch-item">
+          <h2>YouTube</h2>
+          <p>All episodes, past and present, are available on the official Ask a Painter Live YouTube channel.</p>
+          <p><a href="https://www.youtube.com/results?search_query=Ask+a+Painter+Live+%E2%80%93+Nick+Slavik" target="_blank" rel="noopener">Search: Ask a Painter Live – Nick Slavik</a></p>
+        </article>
+
+        <article class="watch-item">
+          <h2>Facebook</h2>
+          <p>Watch live broadcasts and interact in real time on the Ask a Painter Facebook page.</p>
+          <p><a href="https://www.facebook.com/search/top?q=Ask%20a%20Painter%20%E2%80%93%20Nick%20Slavik" target="_blank" rel="noopener">Search: Ask a Painter – Nick Slavik</a></p>
+        </article>
+
+        <article class="watch-item">
+          <h2>Official Website</h2>
+          <p>Full episodes, resources, and show updates can also be found on the official Ask a Painter Live site.</p>
+          <p><a href="https://askapainterlive.com" target="_blank" rel="noopener">Visit: askapainterlive.com</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> AAPwebsite
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
